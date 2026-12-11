@@ -8,8 +8,7 @@ First step towards a water balance for groundwater recharge estimation.
 - HydroSHEDS level 9 sub-basin (390 km²)
 - Daily values summed by month, then averaged over the basin
 
-![Precipitation](<img width="1190" height="790" alt="image" src="https://github.com/user-attachments/assets/d3c34069-7a84-425c-871f-9c22467171ef" />
-)
+![Precipitation](Precipitation)
 
 ## Results
 - Mean annual precipitation: 737 mm
